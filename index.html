@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form-validation</title>
+</head>
+<style>
+form{
+    display: flex;
+    justify-content: center;
+   text-align: center;
+ 
+}
+div{
+    border: 3px solid black;
+    padding: 20px;
+    margin-top: 120px;
+}
+input{
+    margin:10px;
+    width: 300px;
+    height: 40px;
+    text-align: center;
+}
+</style>
+<body>
+    <form>
+        <div>
+            <h1>Form validation</h1>
+    <input type="text" placeholder="your name" id="name">
+    <br>
+    <input type="email" placeholder="your email" id="email">
+    <br>
+     <input type="password" placeholder="password" id="password">
+     <br>
+     <button type="button" onclick="validation()">submit</button>
+     </div>
+    </form>
+    <script src="index.js"></script>
+</body>
+</html>
